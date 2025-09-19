@@ -44,7 +44,7 @@ function App() {
         <SchemaBuilder />
         <ResourcesLibrary />
         <WhySchema />
-        <FutureModules />
+        {/* <FutureModules /> */}
       </div>
     );
   } catch (error) {
